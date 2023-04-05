@@ -1,3 +1,7 @@
+## [Doel van deze opdracht](https://github.com/kosterm14/the-web-is-for-everyone-control-flow/wiki/Analyse#doel-van-deze-opdracht)
+## [Werkwijze](https://github.com/kosterm14/the-web-is-for-everyone-control-flow/wiki/Analyse#werkwijze)
+## [Definition of done](https://github.com/kosterm14/the-web-is-for-everyone-control-flow/wiki/Analyse#definition-of-done)
+
 ## Doel van deze opdracht
 Leren hoe je een Control Flow moet tekenen van je Node-code om data te laden (GET), te posten (POST) en te renderen naar HTML (EJS).
 
