@@ -12,4 +12,5 @@ Ik begon met het maken van een eerste schets van de control flow. Dit bevat een 
 ## Figma ontwerp
 Ter verduidelijking maakte ik daarna van deze schets een [Figma ontwerp](https://www.figma.com/file/kQtasIod09nQrHo5POrWNn/Control-Flow?node-id=0%3A1&t=wtmJZ8YnBXR5jCs6-1).
 
-![image](https://user-images.githubusercontent.com/61830362/230158446-aaf54a7e-8889-497b-9d92-ab9635b21e0c.png)
+![image](https://user-images.githubusercontent.com/61830362/230366873-7b23d8ef-c82a-4302-aed2-030eb8b199ab.png)
+
