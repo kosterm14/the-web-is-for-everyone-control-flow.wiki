@@ -1,7 +1,7 @@
 * [Doel van deze opdracht](https://github.com/kosterm14/the-web-is-for-everyone-control-flow/wiki/Analyse#doel-van-deze-opdracht)
 * [Werkwijze](https://github.com/kosterm14/the-web-is-for-everyone-control-flow/wiki/Analyse#werkwijze)
 * [Definition of done](https://github.com/kosterm14/the-web-is-for-everyone-control-flow/wiki/Analyse#definition-of-done)
-* Wat is een control flow
+* [Wat is een control flow](https://github.com/kosterm14/the-web-is-for-everyone-control-flow/wiki/Analyse#wat-is-een-control-flow)
 
 ## Wat is een control flow
 Met een Control Flow beschrijf je de logica/structuur van je code. De Control Flow (of Flow of Control) toont de volgorde van methodes en functies die worden uitgevoerd in de code. Zo krijg je een duidelijk overzicht van hoe de code werkt en in welke volgorde.
