@@ -1,4 +1,4 @@
-* Voorbeeld uit de les
+* [Voorbeeld uit de les](https://github.com/kosterm14/the-web-is-for-everyone-control-flow/wiki/Control-Flow#voorbeeld-uit-de-les)
 * [Eerste schets](https://github.com/kosterm14/the-web-is-for-everyone-control-flow/wiki/Control-Flow#eerste-schets)
 * [Figma ontwerp](https://github.com/kosterm14/the-web-is-for-everyone-control-flow/wiki/Control-Flow#figma-ontwerp)
 
