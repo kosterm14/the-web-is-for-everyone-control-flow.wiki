@@ -6,8 +6,8 @@
 Ik werkte samen met Eliza en Trisjan omdat we alle drie dezelfde opdrachgever hebben en dus dezelfde pagina's hebben. Als ik in de eerste persoon praat, bedoel ik wij.
 
 ## Voorbeeld uit de les
-<img src= "https://user-images.githubusercontent.com/61830362/230726303-1756cf40-937f-4fa2-899c-b1eb3253bde2.png" width=300px>
-<img src= "https://user-images.githubusercontent.com/61830362/230726316-0130c2d2-42ab-4bbe-a4ad-a41563fe9c7f.png" width=300px>
+<img src= "https://user-images.githubusercontent.com/61830362/230726303-1756cf40-937f-4fa2-899c-b1eb3253bde2.png" width=200px>
+<img src= "https://user-images.githubusercontent.com/61830362/230726316-0130c2d2-42ab-4bbe-a4ad-a41563fe9c7f.png" width=400px>
 
 
 ## Eerste schets
